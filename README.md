@@ -4,17 +4,11 @@
 
 Records CPU, memory, upload and ping of the Automobilista 2 dedicated server during a race, once per second, to find out what causes a stutter. Two PowerShell scripts, with nothing to install.
 
-## The problem
+## How it started
 
-My races had stutters. I host on the same PC I race on, so it could be the server, the game, the processor or the internet, and I had no way of telling them apart.
+Some race nights had stutters. I host on the same PC I race on, so it could be the server, the game, the processor or the internet, and from inside the car they all feel the same.
 
-## The solution
-
-Record the numbers during the race and look at them afterwards, comparing one night with another.
-
-## How I built it
-
-A PowerShell script waits for the server to open, writes one line per second to a spreadsheet file and stops when the server closes. Another one summarises the file and puts two races side by side.
+This script writes one line per second while the server is open. In the first race I measured, with 17 drivers, the server used 9% of a processor core and 2.7 Mbps of upload. It had plenty to spare. The stutters came from somewhere else and I have not found it yet, but at least the server is off the list.
 
 This is the summary it gives after a race: two nights side by side, with the server's CPU, the upload, the ping, the busiest core and the free memory. It was made with the simulated files in [`amostras`](amostras); texts are in Brazilian Portuguese.
 

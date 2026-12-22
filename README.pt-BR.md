@@ -4,17 +4,11 @@
 
 Grava processador, memória, envio de internet e ping do servidor dedicado de Automobilista 2 durante a corrida, uma vez por segundo, para descobrir o que causa uma travada. São dois scripts de PowerShell, sem nada para instalar.
 
-## O problema
+## Como começou
 
-As minhas corridas tinham travadas. Hospedo no mesmo PC em que corro, então podia ser o servidor, o jogo, o processador ou a internet, e eu não tinha como separar uma coisa da outra.
+Algumas noites de corrida tinham travadas. Eu hospedo no mesmo PC em que corro, então podia ser o servidor, o jogo, o processador ou a internet, e de dentro do carro tudo isso parece a mesma coisa.
 
-## A solução
-
-Gravar os números durante a corrida e olhar depois, comparando uma noite com outra.
-
-## Como construí
-
-Um script de PowerShell espera o servidor abrir, grava uma linha por segundo num arquivo de planilha e para quando o servidor fecha. Outro resume o arquivo e põe duas corridas lado a lado.
+Este script grava uma linha por segundo enquanto o servidor está aberto. Na primeira corrida que medi, com 17 pilotos, o servidor usou 9% de um núcleo do processador e 2,7 Mbps de envio. Estava folgado. A causa das travadas é outra e eu ainda não achei, mas pelo menos o servidor saiu da lista.
 
 Este é o resumo que ele dá depois da corrida: duas noites lado a lado, com o processador do servidor, o envio, o ping, o núcleo mais ocupado e a memória livre. Foi feito com os arquivos simulados de [`amostras`](amostras).
 
