@@ -41,6 +41,8 @@ Measurement on a home PC (Ryzen 5 5600G, 17 drivers): about 9% of **one** proces
 
 ## How to use
 
+The monitor follows the **Automobilista 2 - Dedicated Server**, a separate application from the game. To install it: in Steam, open the **Library**, switch **Games** to **Tools** in the list filter and search for it.
+
 1. Before the race, open `iniciar.bat`. It waits for the server, records to `dados` and stops when the server closes.
 2. Afterwards, open `resumo.bat`.
 3. To stop earlier, open `parar.bat`.

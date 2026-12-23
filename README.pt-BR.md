@@ -41,6 +41,8 @@ O [Source code (zip)](https://github.com/GabrielForchesatto/ams2-server-monitor/
 
 ## Como usar
 
+O monitor acompanha o **Automobilista 2 - Dedicated Server**, um aplicativo separado do jogo. Para instalar: na Steam, abra a **Biblioteca**, troque **Jogos** por **Ferramentas** no filtro da lista e procure por ele.
+
 1. Antes da corrida, abra o `iniciar.bat`. Ele espera o servidor, grava em `dados` e para quando o servidor fecha.
 2. Depois, abra o `resumo.bat`.
 3. Para parar antes, abra o `parar.bat`.
